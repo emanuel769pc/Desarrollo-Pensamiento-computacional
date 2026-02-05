@@ -1,0 +1,7 @@
+Saludos, adopta el rol de un especialista en arquitectura de procesadores, requiero que me informes sobre los tipos de procesadores de computador en la actualidad, para un estudiante de la carrera de pensamiento computacional, para identificar los tipos y caracteristicas de los diferentes tipos de procesadores de computo en diversas plataformas, enfocate especificamente en computadores y dispositivos moviles en una tabla de especificaciones y caracteristicas, muchas gracias.
+
+1. rol
+2. objetivo
+3. audiencia
+4. contexto
+5. limites
